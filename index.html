@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Me</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container" id="container">
+        <div class="heading">
+            
+            <h1>Number</h1>
+            <h2>Guessing Game</h2>
+
+        </div>
+        <div class="datacontainer">
+            <h3 class="guessme">Guess the Number</h3>
+            <p class="guess">Between 0 to 50</p>
+            <input type="number" name="number" id="number" placeholder="Guess the number" >
+            <button type="button" class="button" id="check">Check</button>
+            <p id="result" class="result"></p>
+            
+            <button type="button" class="button" id="giveup">Give UP!</button>
+            <button type="button" class="button" id="newgame">New Game</button>
+
+            <div>
+                
+                <p class="attemptsmade" id="attemptsmade">Attempts Made: 0</p>
+            </div>
+        </div>
+    </div>
+    <div id="winnerMessage" class="hide winnerMessage">Congratulations! You guessed it right! </div>
+    <div id="giveupMessage" class="hide giveupMessage"></div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
